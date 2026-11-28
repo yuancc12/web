@@ -375,28 +375,36 @@
     <div class="container">
       <div class="row gy-4">
         <div class="col-lg-8">
-          <div class="portfolio-details-slider swiper">
-            <div class="swiper-wrapper align-items-center">
-              <div class="swiper-slide">
-                <img src="assets/img/專題介紹/SMSVote/投票列表.webp" alt="">
-              </div>
-              <div class="swiper-slide">
-                <img src="assets/img/專題介紹/SMSVote/操作說明.webp" alt="">
-              </div>
-              <div class="swiper-slide">
-                <img src="assets/img/專題介紹/SMSVote/帳號管理.webp" alt="">
-              </div>
-              <div class="swiper-slide">
-                <img src="assets/img/專題介紹/SMSVote/所有帳號.webp" alt="">
-              </div>
-            </div>
-            <div class="swiper-pagination"></div>
-          </div>
-          <div class="mt-4">
-            <video controls style="width:100%; border-radius:8px;">
+          <!-- 主畫面：預設顯示影片，點縮圖後切換為圖片 -->
+          <div style="position:relative;">
+            <video id="sv-video" controls style="width:100%;border-radius:8px;display:block;">
               <source src="assets/video/SMSVoteIntro.mp4" type="video/mp4">
             </video>
+            <img id="sv-img" src="" alt=""
+                 style="display:none;width:100%;border-radius:8px;cursor:pointer;"
+                 title="點擊返回影片"
+                 onclick="document.getElementById('sv-img').style.display='none';document.getElementById('sv-video').style.display='block';">
           </div>
+          <!-- 縮圖列 -->
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">
+            <img src="assets/img/專題介紹/SMSVote/投票列表.webp" alt="投票列表"
+                 style="height:80px;width:auto;border-radius:6px;cursor:pointer;border:2px solid transparent;transition:border-color .2s;"
+                 onmouseover="this.style.borderColor='#149ddd'" onmouseout="this.style.borderColor='transparent'"
+                 onclick="document.getElementById('sv-img').src=this.src;document.getElementById('sv-img').style.display='block';document.getElementById('sv-video').style.display='none';">
+            <img src="assets/img/專題介紹/SMSVote/操作說明.webp" alt="操作說明"
+                 style="height:80px;width:auto;border-radius:6px;cursor:pointer;border:2px solid transparent;transition:border-color .2s;"
+                 onmouseover="this.style.borderColor='#149ddd'" onmouseout="this.style.borderColor='transparent'"
+                 onclick="document.getElementById('sv-img').src=this.src;document.getElementById('sv-img').style.display='block';document.getElementById('sv-video').style.display='none';">
+            <img src="assets/img/專題介紹/SMSVote/帳號管理.webp" alt="帳號管理"
+                 style="height:80px;width:auto;border-radius:6px;cursor:pointer;border:2px solid transparent;transition:border-color .2s;"
+                 onmouseover="this.style.borderColor='#149ddd'" onmouseout="this.style.borderColor='transparent'"
+                 onclick="document.getElementById('sv-img').src=this.src;document.getElementById('sv-img').style.display='block';document.getElementById('sv-video').style.display='none';">
+            <img src="assets/img/專題介紹/SMSVote/所有帳號.webp" alt="所有帳號"
+                 style="height:80px;width:auto;border-radius:6px;cursor:pointer;border:2px solid transparent;transition:border-color .2s;"
+                 onmouseover="this.style.borderColor='#149ddd'" onmouseout="this.style.borderColor='transparent'"
+                 onclick="document.getElementById('sv-img').src=this.src;document.getElementById('sv-img').style.display='block';document.getElementById('sv-video').style.display='none';">
+          </div>
+          <p style="font-size:12px;color:#aaa;margin-top:6px;">點擊縮圖查看截圖，點擊截圖返回影片</p>
         </div>
         <div class="col-lg-4">
           <div class="portfolio-info">
