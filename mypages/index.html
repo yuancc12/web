@@ -20,6 +20,27 @@
 
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
+  <style>
+    #lang-toggle {
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      z-index: 9999;
+      background: #149ddd;
+      color: #fff;
+      border: none;
+      border-radius: 20px;
+      padding: 6px 18px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+      transition: background 0.3s, transform 0.1s;
+      letter-spacing: 1px;
+    }
+    #lang-toggle:hover { background: #0d8fc3; }
+    #lang-toggle:active { transform: scale(0.96); }
+  </style>
 
   <!-- =======================================================
   * Template Name: MyResume
@@ -35,17 +56,18 @@
   <!-- ======= Mobile nav toggle button ======= -->
   <!-- <button type="button" class="mobile-nav-toggle d-xl-none"><i class="bi bi-list mobile-nav-toggle"></i></button> -->
   <i class="bi bi-list mobile-nav-toggle d-lg-none"></i>
+  <button id="lang-toggle" onclick="toggleLang()">EN</button>
   <!-- ======= Header ======= -->
   <header id="header" class="d-flex flex-column justify-content-center">
 
     <nav id="navbar" class="navbar nav-menu">
       <ul>
-        <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>主頁</span></a></li>
-        <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>簡介</span></a></li>
-        <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>個人經驗</span></a></li>
-        <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>作品</span></a></li>
-        <li><a href="#news" class="nav-link scrollto"><i class="bx bx-news"></i> <span>媒體報導</span></a></li>
-        <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>聯繫我</span></a></li>
+        <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span data-i18n="nav.home">主頁</span></a></li>
+        <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span data-i18n="nav.about">簡介</span></a></li>
+        <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span data-i18n="nav.experience">個人經驗</span></a></li>
+        <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span data-i18n="nav.portfolio">作品</span></a></li>
+        <li><a href="#news" class="nav-link scrollto"><i class="bx bx-news"></i> <span data-i18n="nav.news">媒體報導</span></a></li>
+        <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span data-i18n="nav.contact">聯繫我</span></a></li>
       </ul>
     </nav><!-- .nav-menu -->
 
@@ -54,7 +76,7 @@
   <!-- ======= Hero Section ======= -->
   <section id="hero" class="d-flex flex-column justify-content-center">
     <div class="container" data-aos="zoom-in" data-aos-delay="100">
-      <h1>孫源智</h1>
+      <h1 data-i18n="hero.name">孫源智</h1>
       <p> <span class="typed" data-typed-items="Hello There!!,Welcome to my website,My name is Soon Yuan Chi,Nice to meet you all~"></span></p>
       <div class="social-links">
         <a href="https://www.facebook.com/yuanchi.soon" ><i class="bx bxl-facebook"></i></a>
@@ -73,8 +95,8 @@
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
-          <h2>簡介</h2>
-          <h4 class="fst-italic">每次的艱難與勤奮，都帶給你所想要的</h4>
+          <h2 data-i18n="about.title">簡介</h2>
+          <h4 class="fst-italic" data-i18n="about.subtitle">每次的艱難與勤奮，都帶給你所想要的</h4>
         </div>
 
         <div class="row">
@@ -82,8 +104,8 @@
             <img fetchpriority="high" src="assets/img/Profile2.webp" class="img-fluid" alt="">
           </div>
           <div class="col-lg-8 pt-4 pt-lg-0 content">
-            <h3>我的簡介 &amp; 經歷</h3>
-            <p>
+            <h3 data-i18n="about.h3">我的簡介 &amp; 經歷</h3>
+            <p data-i18n="about.p1">
               你好，我叫孫源智，畢業於臺師大<strong>科技應用與人力資源發展學系</strong>，現就讀臺大<strong>資訊網路與多媒體研究所</strong>與臺師大<strong>圖書資訊學研究所</strong>，是位24歲的馬來西亞人。</br>
             </p>
             <div class="row">
@@ -104,7 +126,7 @@
                 </ul>
               </div>
             </div>
-            <p>
+            <p data-i18n="about.p2">
              我是個熱愛學習的人，目前修習與自修了許多程式語言與其他相關的能力,為的就是增強自己的能力。此外，我也善於團隊合作與溝通，常在團隊中擔任溝通橋梁與組長，從中培養領導與管理能力。</br>
              雖然現在的我有許多的不足，但也會努力學習，讓自己能夠再社會中發揮才能，也希望各界人士給予我肯定與機會，我也會努力發揮自己的才能，並也讓自己能在公司發揮最大的作用，不會辜負大家給予的期待。
             </p>
@@ -121,8 +143,8 @@
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
-          <h2>技能</h2>
-          <p>自我認知與探索，了解自己的能力</p>
+          <h2 data-i18n="skills.title">技能</h2>
+          <p data-i18n="skills.subtitle">自我認知與探索，了解自己的能力</p>
         </div>
 
         <div class="row skills-content">
@@ -216,46 +238,46 @@
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
-          <h2>個人經歷</h2>
+          <h2 data-i18n="resume.title">個人經歷</h2>
           
         </div>
 
         <div class="row">
           <div class="col-lg-6">
-            <h3 class="resume-title" >總覽</h3>
+            <h3 class="resume-title" data-i18n="resume.summary">總覽</h3>
             <div class="resume-item pb-0">
-              <h4>孫源智</h4>
-              <p><em>出生於馬來西亞柔佛州，從國小到高中讀華文學校，有良好中文，馬來語與英語的理解與基礎能力</em></p>
+              <h4 data-i18n="resume.name">孫源智</h4>
+              <p><em data-i18n="resume.summary.desc">出生於馬來西亞柔佛州，從國小到高中讀華文學校，有良好中文，馬來語與英語的理解與基礎能力</em></p>
               <ul>
-                <li>馬來西亞，柔佛州巴西古當縣</li>
+                <li data-i18n="resume.location">馬來西亞，柔佛州巴西古當縣</li>
                 <li>(886) 900-088-241</li>
                 <li>(60) 198-803-110</li>
                 <li>ydsoon02@gmail.com</li>
               </ul>
             </div>
 
-            <h3 class="resume-title">教育程度</h3>
+            <h3 class="resume-title" data-i18n="resume.education">教育程度</h3>
             <div class="resume-item">
-              <h4>圖書資訊學研究所</h4>
+              <h4 data-i18n="resume.edu.lib">圖書資訊學研究所</h4>
                 <h5>2025 - 至今</h5>
-                <p><em>學習資訊專業學院，國立臺灣師範大學</em></p>
-                <p>培養技能：前後端開發，使用者經驗，人工智慧</p>
-              <h4>科技應用與人力資源發展學系</h4>
+                <p><em data-i18n="resume.edu.lib.school">學習資訊專業學院，國立臺灣師範大學</em></p>
+                <p data-i18n="resume.edu.lib.skills">培養技能：前後端開發，使用者經驗，人工智慧</p>
+              <h4 data-i18n="resume.edu.tahrd">科技應用與人力資源發展學系</h4>
                 <h5>2022 - 2025</h5>
-                <p><em>科技與工程學院，國立臺灣師範大學</em></p>
-                <p>培養技能：前後端開發，大語言模型，數位學習</p>
-              <h4>學習科學學士學位學程</h4>
+                <p><em data-i18n="resume.edu.tahrd.school">科技與工程學院，國立臺灣師範大學</em></p>
+                <p data-i18n="resume.edu.tahrd.skills">培養技能：前後端開發，大語言模型，數位學習</p>
+              <h4 data-i18n="resume.edu.ls">學習科學學士學位學程</h4>
                 <h5>2021 - 2025</h5>
-                <p><em>學習資訊專業學院，國立臺灣師範大學</em></p>
-                <p>培養技能：視覺化行爲分析，課程設計，行爲與科學分析</p>
-              <h4>教育學院學士班</h4>
+                <p><em data-i18n="resume.edu.ls.school">學習資訊專業學院，國立臺灣師範大學</em></p>
+                <p data-i18n="resume.edu.ls.skills">培養技能：視覺化行爲分析，課程設計，行爲與科學分析</p>
+              <h4 data-i18n="resume.edu.edu">教育學院學士班</h4>
                 <h5>2021 - 2021</h5>
-                <p><em>教育學院，國立臺灣師範大學</em></p>
-                <p>培養技能：跨領域合作，團隊領導</p> 
-              <h4>電機電子科</h4>
+                <p><em data-i18n="resume.edu.edu.school">教育學院，國立臺灣師範大學</em></p>
+                <p data-i18n="resume.edu.edu.skills">培養技能：跨領域合作，團隊領導</p>
+              <h4 data-i18n="resume.edu.ee">電機電子科</h4>
                 <h5>2018 - 2020</h5>
-                <p><em>寬柔中學古來分校</em></p>
-              <h4>相關證照</h4>
+                <p><em data-i18n="resume.edu.ee.school">寬柔中學古來分校</em></p>
+              <h4 data-i18n="resume.certs">相關證照</h4>
                 <p>AWS_CIF證照</p>
                 <p>Career Essentials in Generative AI - Microsoft and LinkedIn</p>
                 <p>微軟人工智慧證照 AI-900</p>
@@ -268,94 +290,94 @@
                 <p>數位人文藝術學分學程</p>
                 <p>學習與資訊學分學程</p>
                 <p>急救證照</p>
-              <h4>相關競賽與研究</h4>
-                <p>郵政大數據競賽-優等獎</p>
-                <p>專題製作-校外評委特優第一名</p>
-                <p>台師大實習競賽-第三名</p>
-                <p>數位學習導論專題競賽-第三名</p>
-                <p>國科會大專生研究計劃</p>
+              <h4 data-i18n="resume.competitions">相關競賽與研究</h4>
+                <p data-i18n="resume.comp1">郵政大數據競賽-優等獎</p>
+                <p data-i18n="resume.comp2">專題製作-校外評委特優第一名</p>
+                <p data-i18n="resume.comp3">台師大實習競賽-第三名</p>
+                <p data-i18n="resume.comp4">數位學習導論專題競賽-第三名</p>
+                <p data-i18n="resume.comp5">國科會大專生研究計劃</p>
             </div>
           </div>
           <div class="col-lg-6">
-            <h3 class="resume-title">工作經驗</h3>
+            <h3 class="resume-title" data-i18n="resume.work">工作經驗</h3>
             <div class="resume-item">
-              <h4>國泰人壽-數據實習生</h4>
-              <h5>數據暨人工智慧發展部</h5>
+              <h4 data-i18n="work.cathay">國泰人壽-數據實習生</h4>
+              <h5 data-i18n="work.cathay.dept">數據暨人工智慧發展部</h5>
               <h5>2026/09 - </h5>
-              <p><em>CathayLife國泰人壽有限公司 </em></p>
+              <p><em data-i18n="work.cathay.company">CathayLife國泰人壽有限公司 </em></p>
             </div>
             <div class="resume-item">
-              <h4>MetaGuru-研發工程師</h4>
-              <h5>產品開發部</h5>
+              <h4 data-i18n="work.metaguru.eng">MetaGuru-研發工程師</h4>
+              <h5 data-i18n="work.metaguru.dept">產品開發部</h5>
               <h5>2025/07 - 2026/07</h5>
-              <p><em>MetaGuru逐鹿數位股份有限公司 </em></p>
+              <p><em data-i18n="work.metaguru.company">MetaGuru逐鹿數位股份有限公司 </em></p>
             </div>
             <div class="resume-item">
-              <h4>MetaGuru-研發實習生</h4>
-              <h5>產品開發部</h5>
+              <h4 data-i18n="work.metaguru.intern">MetaGuru-研發實習生</h4>
+              <h5 data-i18n="work.metaguru.dept">產品開發部</h5>
               <h5>2025/05 - 2025/06</h5>
-              <p><em>MetaGuru逐鹿數位股份有限公司 </em></p>
+              <p><em data-i18n="work.metaguru.company">MetaGuru逐鹿數位股份有限公司 </em></p>
             </div>
             <div class="resume-item">
-              <h4>MetaAge-人資數位科技實習生</h4>
-              <h5>人力資源部</h5>
+              <h4 data-i18n="work.metaage">MetaAge-人資數位科技實習生</h4>
+              <h5 data-i18n="work.metaage.dept">人力資源部</h5>
               <h5>2024/06 - 2025/05</h5>
-              <p><em>MetaAge邁達特數位股份有限公司 </em></p>
+              <p><em data-i18n="work.metaage.company">MetaAge邁達特數位股份有限公司 </em></p>
             </div>
             <div class="resume-item">
-              <h4>科技應用與人力資源發展學系-數位學習教材研究助理</h4>
+              <h4 data-i18n="work.tahrd.ra">科技應用與人力資源發展學系-數位學習教材研究助理</h4>
               <h5>2023/02 - 2024/12 </h5>
-              <p><em>科技與工程學院-科技應用與人力資源發展學系</em></p>
+              <p><em data-i18n="work.tahrd.company">科技與工程學院-科技應用與人力資源發展學系</em></p>
             </div>
             <div class="resume-item">
-              <h4>學習科學學士學位學程-工讀生</h4>
+              <h4 data-i18n="work.ls.staff">學習科學學士學位學程-工讀生</h4>
               <h5>2021/10 - 2024/12</h5>
-              <p><em>學習資訊專業學院-學習科學學士學位學程</em></p>
+              <p><em data-i18n="work.ls.company">學習資訊專業學院-學習科學學士學位學程</em></p>
             </div>
             <div class="resume-item">
-              <h4>典藏閱覽組-工讀生</h4>
+              <h4 data-i18n="work.lib.staff">典藏閱覽組-工讀生</h4>
               <h5>2023/02 -2024/05 </h5>
-              <p><em>圖書館 </em></p>
+              <p><em data-i18n="work.lib.company">圖書館 </em></p>
             </div>
             <div class="resume-item">
-              <h4>學習科學學士學位學程-視覺化行爲分析研究研究助理</h4>
+              <h4 data-i18n="work.ls.ra">學習科學學士學位學程-視覺化行爲分析研究研究助理</h4>
               <h5>2022/01 - 2023/05</h5>
-              <p><em>學習資訊專業學院-學習科學學士學位學程</em></p>
+              <p><em data-i18n="work.ls.company">學習資訊專業學院-學習科學學士學位學程</em></p>
             </div>
             <div class="col-lg-6">
-              <h3 class="resume-title">社團與活動經驗</h3>
+              <h3 class="resume-title" data-i18n="resume.clubs">社團與活動經驗</h3>
               <div class="resume-item">
-                <h4>MetaAge邁達特數位股份有限公司</h4>
+                <h4 data-i18n="club.metaage">MetaAge邁達特數位股份有限公司</h4>
                 <h5>2025</h5>
-                <p>STP種子培訓計劃-RPA顧問</p>
+                <p data-i18n="club.metaage.2025">STP種子培訓計劃-RPA顧問</p>
                 <h5>2024</h5>
-                <p>暑期營隊活動-課堂講師</p>
+                <p data-i18n="club.metaage.2024">暑期營隊活動-課堂講師</p>
               </div>
               <div class="resume-item">
-                <h4>雁行臺灣協會</h4>
+                <h4 data-i18n="club.yanxing">雁行臺灣協會</h4>
                 <h5>2024</h5>
-                <p>清華大學兩岸青年暑期參訪交流會</p>
+                <p data-i18n="club.yanxing.2024">清華大學兩岸青年暑期參訪交流會</p>
                 <h5>2023</h5>
-                <p>校外企業參訪活動-總召</p>
+                <p data-i18n="club.yanxing.2023">校外企業參訪活動-總召</p>
               </div>
               <div class="resume-item">
-                <h4>寬柔中學旅臺同學會</h4>
+                <h4 data-i18n="club.klass">寬柔中學旅臺同學會</h4>
                 <h5>2023</h5>
-                <p>第五十七屆寬柔中學旅台同學會-輔導股股長</p>
-                <p>第五十七屆寬柔中學旅台同學會寒假輔導暨赴台說明會-總召</p>
-                <p>第五十六屆寬柔中學旅台同學會會員暨改選大會-秘書</p>
+                <p data-i18n="club.klass.1">第五十七屆寬柔中學旅台同學會-輔導股股長</p>
+                <p data-i18n="club.klass.2">第五十七屆寬柔中學旅台同學會寒假輔導暨赴台說明會-總召</p>
+                <p data-i18n="club.klass.3">第五十六屆寬柔中學旅台同學會會員暨改選大會-秘書</p>
               </div>
               <div class="resume-item">
-                <h4>國立臺灣師範大學馬來西亞同學會</h4>
+                <h4 data-i18n="club.ntnu.my">國立臺灣師範大學馬來西亞同學會</h4>
                 <h5>2023</h5>
-                <p>國立臺灣師範大學馬來西亞同學會第八屆會員大會-副主席</p>
-                <p>國立臺灣師範大學馬來西亞同學會第八屆迎新-場器股股員</p>
-                <p>國立臺灣師範大學馬來西亞同學會第七屆大馬周-美術股股員</p>
+                <p data-i18n="club.ntnu.my.1">國立臺灣師範大學馬來西亞同學會第八屆會員大會-副主席</p>
+                <p data-i18n="club.ntnu.my.2">國立臺灣師範大學馬來西亞同學會第八屆迎新-場器股股員</p>
+                <p data-i18n="club.ntnu.my.3">國立臺灣師範大學馬來西亞同學會第七屆大馬周-美術股股員</p>
               </div>
               <div class="resume-item">
-                <h4>國立臺灣師範大學教育學院學士班</h4>
+                <h4 data-i18n="club.edu">國立臺灣師範大學教育學院學士班</h4>
                 <h5>2023</h5>
-                <p>國立臺灣師範大學第四屆教育學院學士班-環境設備部部長</p>
+                <p data-i18n="club.edu.1">國立臺灣師範大學第四屆教育學院學士班-環境設備部部長</p>
               </div>
             </div>
           </div>
@@ -369,17 +391,17 @@
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
-          <h2>作品</h2>
-          <p>展示與製作的作品集和相關文件</p>
+          <h2 data-i18n="portfolio.title">作品</h2>
+          <p data-i18n="portfolio.subtitle">展示與製作的作品集和相關文件</p>
         </div>
         <!--展示出來的-->
         <div class="row">
           <div class="col-lg-12 d-flex justify-content-center" data-aos="fade-up" data-aos-delay="100">
             <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">所有</li>
-              <li data-filter=".filter-1">專題論文與製作</li>
-              <li data-filter=".filter-2">參賽與活動照片</li>
-              <li data-filter=".filter-3">相關證書與文件</li>
+              <li data-filter="*" class="filter-active" data-i18n="filter.all">所有</li>
+              <li data-filter=".filter-1" data-i18n="filter.projects">專題論文與製作</li>
+              <li data-filter=".filter-2" data-i18n="filter.events">參賽與活動照片</li>
+              <li data-filter=".filter-3" data-i18n="filter.certs">相關證書與文件</li>
             </ul>
           </div>
         </div>
@@ -390,7 +412,7 @@
               <img src="assets/img/相關證書與文件/Linkedin_生成式人工智慧職業證照.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>Career Essentials in Generative AI</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/Linkedin_生成式人工智慧職業證照.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Linkedin_生成式人工智慧職業證照"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -404,7 +426,7 @@
               <img src="assets/img/專題論文與製作/自來水博物館.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>自來水博物館的秘密探索</h4>
-                <p>專題論文與製作 </p>
+                <p data-i18n="filter.projects">專題論文與製作 </p>
                 <div class="portfolio-links">
                   <a href="assets/img/專題論文與製作/自來水博物館.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="自來水博物館的秘密探索"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -418,7 +440,7 @@
               <img src="assets/img/專題論文與製作/遊戲專題製作.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>英語大卡關</h4>
-                <p>專題論文與製作</p>
+                <p data-i18n="filter.projects">專題論文與製作</p>
                 <div class="portfolio-links">
                   <a href="assets/img/專題論文與製作/遊戲專題製作.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="英語大卡關"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -432,7 +454,7 @@
               <img src="assets/img/相關證書與文件/數位學習導論證書.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>數位學習導論證書</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/數位學習導論證書.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="數位學習導論證書"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -446,7 +468,7 @@
               <img src="assets/img/參賽與活動照片/數位學習導論.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>數位學習導論專題競賽</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/數位學習導論.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="數位學習導論專題競賽-第三名"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -460,7 +482,7 @@
               <img src="assets/img/參賽與活動照片/實習故事競賽.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>實習故事競賽</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/實習故事競賽.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="實習故事競賽"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -474,7 +496,7 @@
               <img src="assets/img/參賽與活動照片/師範大學馬來西亞同學會大馬周美術股.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>國立臺灣師範大學馬來西亞同學會大馬周美術股</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/師範大學馬來西亞同學會大馬周美術股.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="國立臺灣師範大學馬來西亞同學會大馬周美術股"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -488,7 +510,7 @@
               <img src="assets/img/參賽與活動照片/師範大學馬來西亞同學會迎新場器股.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>國立臺灣師範大學馬來西亞同學會第八屆迎新-場器股</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/師範大學馬來西亞同學會迎新場器股.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="國立臺灣師範大學馬來西亞同學會第八屆迎新-場器股"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -502,7 +524,7 @@
               <img src="assets/img/專題論文與製作/師範大學馬來西亞同學會會服.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>國立臺灣師範大學馬來西亞同學會會服</h4>
-                <p>專題論文與製作</p>
+                <p data-i18n="filter.projects">專題論文與製作</p>
                 <div class="portfolio-links">
                   <a href="assets/img/專題論文與製作/師範大學馬來西亞同學會會服.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="國立臺灣師範大學馬來西亞同學會第八屆會服獲獎作品"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -517,7 +539,7 @@
               <img src="assets/img/相關證書與文件/寬柔中學旅台同學會寒假輔導總召證書.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>寬柔中學旅台同學會寒假輔導總召證書</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/寬柔中學旅台同學會寒假輔導總召證書.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="寬柔中學旅台同學會第五十六屆通訊錄獲獎作品"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -532,7 +554,7 @@
               <img src="assets/img/相關證書與文件/Goolge_AI職場通識學程.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>Goolge_AI職場通識學程</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/寬柔中學旅台同學會寒假輔導總召證書.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="寬柔中學旅台同學會第五十六屆通訊錄獲獎作品"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -546,7 +568,7 @@
               <img src="assets/img/相關證書與文件/Google Cloude學程.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>Google Cloude學程</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/Google Cloude學程.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Google Cloude學程"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -560,7 +582,7 @@
               <img src="assets/img/相關證書與文件/Goole 數位行銷學程.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>Goole 數位行銷學程</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/Goole 數位行銷學程.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Goole 數位行銷學程"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -574,7 +596,7 @@
               <img src="assets/img/專題論文與製作/寬柔中學旅台同學會通訊錄.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>寬柔中學旅台同學會通訊錄</h4>
-                <p>專題論文與製作</p>
+                <p data-i18n="filter.projects">專題論文與製作</p>
                 <div class="portfolio-links">
                   <a href="assets/img/專題論文與製作/寬柔中學旅台同學會通訊錄.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="寬柔中學旅台同學會第五十六屆通訊錄獲獎作品"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -589,7 +611,7 @@
               <img src="assets/img/相關證書與文件/資訊科技應用學分學程.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>資訊科技應用學分學程</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/資訊科技應用學分學程.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="資訊科技應用學分學程"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -602,7 +624,7 @@
               <img src="assets/img/專題論文與製作/線上課程設計(Python基礎程式設計).webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>線上課程設計（Python基礎程式設計）</h4>
-                <p>專題論文與製作</p>
+                <p data-i18n="filter.projects">專題論文與製作</p>
                 <div class="portfolio-links">
                   <a href="assets/img/專題論文與製作/線上課程設計(Python基礎程式設計).webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="線上課程設計"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="作品詳情"><i class="bx bx-link"></i></a>
@@ -616,7 +638,7 @@
               <img src="assets/img/專題論文與製作/馬來西亞華人獨立中學學生人數進況.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>馬來西亞華人獨立中學學生人數進況</h4>
-                <p>專題論文與製作</p>
+                <p data-i18n="filter.projects">專題論文與製作</p>
                 <div class="portfolio-links">
                   <a href="assets/img/專題論文與製作/馬來西亞華人獨立中學學生人數進況.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="馬來西亞華人獨立中學學生人數進況"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="作品詳情"><i class="bx bx-link"></i></a>
@@ -726,7 +748,7 @@
               <img src="assets/img/相關證書與文件/AZ-900證照.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>微軟雲端證照(AZ-900)</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/AZ-900證照.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="微軟雲端證照(AZ-900)"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -740,7 +762,7 @@
               <img src="assets/img/相關證書與文件/AI-900證照.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>微軟雲端證照(AI-900)</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/AI-900證照.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="微軟雲端證照(AI-900)"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -754,7 +776,7 @@
               <img src="assets/img/相關證書與文件/學習與資訊學分學程.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>學習與資訊學分學程</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/學習與資訊學分學程.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="學習與資訊學分學程"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -768,7 +790,7 @@
               <img src="assets/img/專題介紹/HR人資AI系統/HR人資AI系統.webp" class="img-fluid" alt=""  > 
               <div class="portfolio-info">
                 <h4>HR人資AI系統</h4>
-                <p>專題論文與製作</p>
+                <p data-i18n="filter.projects">專題論文與製作</p>
                 <div class="portfolio-links">
                   <a href="assets/img/專題介紹/HR人資AI系統/HR人資AI系統.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="HR人資AI系統"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -781,7 +803,7 @@
               <img src="assets/img/參賽與活動照片/清華兩岸青年交流會/清大西門.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>清華兩岸青年交流會</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/清華兩岸青年交流會/清大西門.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="清華兩岸青年交流營"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -795,7 +817,7 @@
               <img src="assets/img/參賽與活動照片/清華兩岸青年交流會/清大校徽.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>清華兩岸青年交流會</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/清華兩岸青年交流會/清大校徽.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="清華兩岸青年交流營"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -809,7 +831,7 @@
               <img src="assets/img/參賽與活動照片/清華兩岸青年交流會/自我介紹.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>清華兩岸青年交流會</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/清華兩岸青年交流會/自我介紹.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="清華兩岸青年交流營"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -823,7 +845,7 @@
               <img src="assets/img/參賽與活動照片/清華兩岸青年交流會/北京大學.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>清華兩岸青年交流會</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/清華兩岸青年交流會/北京大學.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="清華兩岸青年交流營"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -838,7 +860,7 @@
               <img src="assets/img/參賽與活動照片/邁達特AI營/邁達特AI營隊1.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>邁達特AI營</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/邁達特AI營/邁達特AI營隊1.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="邁達特AI營"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -852,7 +874,7 @@
               <img src="assets/img/相關證書與文件/ERP商業分析師證照.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>ERP商業分析師證照</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/ERP商業分析師證照.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="ERP商業分析師證照"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -866,7 +888,7 @@
               <img src="assets/img/相關證書與文件/實習故事競賽證書.webp" class="img-fluid" alt=""  >
               <div class="portfolio-info">
                 <h4>實習故事競賽證書</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/實習故事競賽證書.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="實習故事競賽證書"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -880,7 +902,7 @@
               <img src="assets/img/參賽與活動照片/邁達特AI營/邁達特AI營隊2.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>邁達特AI營</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/邁達特AI營/邁達特AI營隊2.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="邁達特AI營"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -894,7 +916,7 @@
               <img src="assets/img/參賽與活動照片/邁達特AI營/邁達特AI營隊3.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>邁達特AI營</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/邁達特AI營/邁達特AI營隊3.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="邁達特AI營"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -908,7 +930,7 @@
               <img src="assets/img/參賽與活動照片/郵政大數據競賽.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>郵政大數據競賽</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/郵政大數據競賽.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="郵政大數據競賽"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -922,7 +944,7 @@
               <img src="assets/img/參賽與活動照片/邁達特AI營/邁達特AI營隊4.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>邁達特AI營</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/邁達特AI營/邁達特AI營隊4.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="邁達特AI營"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -936,7 +958,7 @@
               <img src="assets/img/參賽與活動照片/專題製作.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>專題製作</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/專題製作.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="專題製作"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -950,7 +972,7 @@
               <img src="assets/img/相關證書與文件/永和國中營隊感謝狀.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>永和國中營隊</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/永和國中營隊感謝狀.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="永和國中營隊"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -964,7 +986,7 @@
               <img src="assets/img/相關證書與文件/111學行優良獎狀.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>111學行優良獎狀</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/111學行優良獎狀.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="111學行優良獎狀"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -978,7 +1000,7 @@
               <img src="assets/img/相關證書與文件/郵政大數據競賽證書.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>郵政大數據競賽-優等獎</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/郵政大數據競賽證書.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="郵政大數據競賽-優等獎"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -992,7 +1014,7 @@
               <img src="assets/img/相關證書與文件/書卷獎.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>書卷獎</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/書卷獎.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="書卷獎"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -1006,7 +1028,7 @@
               <img src="assets/img/相關證書與文件/EmilyRpa.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>EmilyRPA</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/EmilyRpa.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="EmilyRPA"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -1020,7 +1042,7 @@
               <img src="assets/img/相關證書與文件/AWS_Certified_AI_Practitioner_certificate.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>AWS Certified AI Practitioner certificate</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/AWS_Certified_AI_Practitioner_certificate.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="AWS Certified AI Practitioner certificate"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -1034,7 +1056,7 @@
               <img src="assets/img/相關證書與文件/專題製作證書.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>專題製作證書</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/專題製作證書.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="專題製作"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -1048,7 +1070,7 @@
               <img src="assets/img/相關證書與文件/僑委會傑出學生獎學金.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>僑委會傑出學生獎學金</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/僑委會傑出學生獎學金.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="僑務委員會傑出學生獎學金"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -1062,7 +1084,7 @@
               <img src="assets/img/相關證書與文件/商業分析學分學程.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>商業分析學分學程</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/商業分析學分學程.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="商業分析學分學程"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -1076,7 +1098,7 @@
               <img src="assets/img/相關證書與文件/數位人文與藝術學分學程.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>數位人文與藝術學分學程</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/數位人文與藝術學分學程.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="數位人文與藝術學分學程"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -1090,7 +1112,7 @@
               <img src="assets/img/參賽與活動照片/ESG-AI系統.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>ESG-AI系統</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/ESG-AI系統.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="ESG-AI系統"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -1105,7 +1127,7 @@
               <img src="assets/img/相關證書與文件/畢業證書.webp" class="img-fluid" alt="" >
               <div class="portfolio-info">
                 <h4>畢業證書</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/畢業證書.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="畢業證書"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -1119,7 +1141,7 @@
               <img src="assets/img/相關證書與文件/IBM_AI_Fundamentals.webp" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <h4>IBM AI Fundamentals</h4>
-                <p>相關證書與文件</p>
+                <p data-i18n="filter.certs">相關證書與文件</p>
                 <div class="portfolio-links">
                   <a href="assets/img/相關證書與文件/IBM_AI_Fundamentals.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="IBM SkillsBuild AI Fundamentals"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -1133,7 +1155,7 @@
               <img src="assets/img/專題論文與製作/SMSVote.webp" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <h4>SMS匿名投票系統</h4>
-                <p>專題論文與製作</p>
+                <p data-i18n="filter.projects">專題論文與製作</p>
                 <div class="portfolio-links">
                   <a href="assets/img/專題論文與製作/SMSVote.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="SMS匿名投票系統"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -1147,7 +1169,7 @@
               <img src="assets/img/專題論文與製作/統一資訊生活管家.webp" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <h4>統一資訊生活管家</h4>
-                <p>專題論文與製作</p>
+                <p data-i18n="filter.projects">專題論文與製作</p>
                 <div class="portfolio-links">
                   <a href="assets/img/專題論文與製作/統一資訊生活管家.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="統一資訊生活管家"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -1161,7 +1183,7 @@
               <img src="assets/img/參賽與活動照片/統一資訊生活管家_活動照片圖.webp" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <h4>生成式AI應用黑客松競賽</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/統一資訊生活管家_活動照片圖.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="2026雲湧智生 生成式AI應用黑客松競賽"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -1175,7 +1197,7 @@
               <img src="assets/img/參賽與活動照片/統一資訊生活管家_活動照片圖2.webp" class="img-fluid" alt="">
               <div class="portfolio-info">
                 <h4>生成式AI應用黑客松競賽</h4>
-                <p>參賽與活動照片</p>
+                <p data-i18n="filter.events">參賽與活動照片</p>
                 <div class="portfolio-links">
                   <a href="assets/img/參賽與活動照片/統一資訊生活管家_活動照片圖2.webp" data-gallery="portfolioGallery" class="portfolio-lightbox" title="2026雲湧智生 生成式AI應用黑客松競賽"><i class="bx bx-plus"></i></a>
                   <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
@@ -1197,8 +1219,8 @@
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
-          <h2>媒體報導</h2>
-          <p>過去在媒體上的相關報導與分享</p>
+          <h2 data-i18n="news.title">媒體報導</h2>
+          <p data-i18n="news.subtitle">過去在媒體上的相關報導與分享</p>
         </div>
 
         <div class="news-scroll-wrapper">
@@ -1209,10 +1231,10 @@
                 <img src="https://media.zenfs.com/ko/ner.gov.tw/5e4dbe533ee181adf5dcedf2b5205d43" alt="單國璽基金會小小職人計畫" loading="lazy">
               </div>
               <div class="news-body">
-                <span class="news-source">Yahoo 新聞</span>
-                <h5 class="news-title">單國璽基金會「小小職人計畫」 原鄉學童一探AI科技奧秘</h5>
-                <p class="news-date"><i class="bi bi-calendar3"></i> 2025年1月24日</p>
-                <p class="news-desc">基金會帶領台灣原鄉學童，透過互動式AI學習平台，探索人工智慧在日常生活中的應用奧秘。</p>
+                <span class="news-source" data-i18n="news1.source">Yahoo 新聞</span>
+                <h5 class="news-title" data-i18n="news1.title">單國璽基金會「小小職人計畫」 原鄉學童一探AI科技奧秘</h5>
+                <p class="news-date"><i class="bi bi-calendar3"></i> <span data-i18n="news1.date">2025年1月24日</span></p>
+                <p class="news-desc" data-i18n="news1.desc">基金會帶領台灣原鄉學童，透過互動式AI學習平台，探索人工智慧在日常生活中的應用奧秘。</p>
               </div>
             </div>
 
@@ -1221,10 +1243,10 @@
                 <img src="assets/img/專題介紹/HR人資AI系統/HR人資AI系統.webp" alt="臺師大AI智慧孿生管家技術" loading="lazy">
               </div>
               <div class="news-body">
-                <span class="news-source">臺師大新聞</span>
-                <h5 class="news-title">臺師大AI智慧孿生管家技術亮相 激發學生創新能力</h5>
-                <p class="news-date"><i class="bi bi-calendar3"></i> 2024年6月11日</p>
-                <p class="news-desc">臺師大科技應用與人力資源發展學系團隊於COMPUTEX/InnoVEX 2024展出AI智慧孿生管家技術，展現學生創新成果。</p>
+                <span class="news-source" data-i18n="news2.source">臺師大新聞</span>
+                <h5 class="news-title" data-i18n="news2.title">臺師大AI智慧孿生管家技術亮相 激發學生創新能力</h5>
+                <p class="news-date"><i class="bi bi-calendar3"></i> <span data-i18n="news2.date">2024年6月11日</span></p>
+                <p class="news-desc" data-i18n="news2.desc">臺師大科技應用與人力資源發展學系團隊於COMPUTEX/InnoVEX 2024展出AI智慧孿生管家技術，展現學生創新成果。</p>
               </div>
             </div>
 
@@ -1233,10 +1255,10 @@
                 <img src="https://alumni.ntnu.edu.tw/UploadImage/ActiveMessageItem/637951407277005762.jpg" alt="田家炳獎學金頒獎" loading="lazy">
               </div>
               <div class="news-body">
-                <span class="news-source">臺師大校友</span>
-                <h5 class="news-title">田家炳優秀博士生及人文德順獎學金頒獎 鼓勵學生耕耘學業回饋社會</h5>
-                <p class="news-date"><i class="bi bi-calendar3"></i> 2022年8月1日</p>
-                <p class="news-desc">臺師大教育學院舉辦聯合頒獎典禮，表彰優秀學生，鼓勵博士生耕耘學業並回饋社會。</p>
+                <span class="news-source" data-i18n="news3.source">臺師大校友</span>
+                <h5 class="news-title" data-i18n="news3.title">田家炳優秀博士生及人文德順獎學金頒獎 鼓勵學生耕耘學業回饋社會</h5>
+                <p class="news-date"><i class="bi bi-calendar3"></i> <span data-i18n="news3.date">2022年8月1日</span></p>
+                <p class="news-desc" data-i18n="news3.desc">臺師大教育學院舉辦聯合頒獎典禮，表彰優秀學生，鼓勵博士生耕耘學業並回饋社會。</p>
               </div>
             </div>
 
@@ -1245,10 +1267,10 @@
                 <img src="assets/img/參賽與活動照片/實習故事競賽.webp" alt="實習故事競賽" loading="lazy">
               </div>
               <div class="news-body">
-                <span class="news-source">臺師大新聞</span>
-                <h5 class="news-title">職涯發展中心實習故事競賽 展現學生收穫與成長</h5>
-                <p class="news-date"><i class="bi bi-calendar3"></i> 2024年11月29日</p>
-                <p class="news-desc">職涯發展中心舉辦實習故事競賽頒獎典禮，學生分享跨越職場挑戰的成長歷程與實習收穫。</p>
+                <span class="news-source" data-i18n="news4.source">臺師大新聞</span>
+                <h5 class="news-title" data-i18n="news4.title">職涯發展中心實習故事競賽 展現學生收穫與成長</h5>
+                <p class="news-date"><i class="bi bi-calendar3"></i> <span data-i18n="news4.date">2024年11月29日</span></p>
+                <p class="news-desc" data-i18n="news4.desc">職涯發展中心舉辦實習故事競賽頒獎典禮，學生分享跨越職場挑戰的成長歷程與實習收穫。</p>
               </div>
             </div>
 
@@ -1257,10 +1279,10 @@
                 <img src="assets/img/參賽與活動照片/郵政大數據競賽.webp" alt="郵政大數據競賽優等獎" loading="lazy">
               </div>
               <div class="news-body">
-                <span class="news-source">獎金獵人</span>
-                <h5 class="news-title">AI郵局 智創新局 — 2024 郵政大數據競賽</h5>
-                <p class="news-date"><i class="bi bi-calendar3"></i> 2024年</p>
-                <p class="news-desc">以「AI郵局 智創新局」為題參加2024郵政大數據競賽，榮獲優等獎，展現AI技術與郵政業務的創新整合。</p>
+                <span class="news-source" data-i18n="news5.source">獎金獵人</span>
+                <h5 class="news-title" data-i18n="news5.title">AI郵局 智創新局 — 2024 郵政大數據競賽</h5>
+                <p class="news-date"><i class="bi bi-calendar3"></i> <span data-i18n="news5.date">2024年</span></p>
+                <p class="news-desc" data-i18n="news5.desc">以「AI郵局 智創新局」為題參加2024郵政大數據競賽，榮獲優等獎，展現AI技術與郵政業務的創新整合。</p>
               </div>
             </div>
 
@@ -1269,10 +1291,10 @@
                 <img src="assets/img/參賽與活動照片/清華兩岸青年交流會/清大西門.webp" alt="兩岸青年暑期參訪交流活動" loading="lazy">
               </div>
               <div class="news-body">
-                <span class="news-source">清華大學</span>
-                <h5 class="news-title">2024年兩岸青年暑期參訪交流活動圓滿收官</h5>
-                <p class="news-date"><i class="bi bi-calendar3"></i> 2024年8月19日</p>
-                <p class="news-desc">由清華大學兩岸發展研究院、雁行台灣協會共同組織，24位台灣高校學生完成為期十天的北京參訪交流之旅。</p>
+                <span class="news-source" data-i18n="news6.source">清華大學</span>
+                <h5 class="news-title" data-i18n="news6.title">2024年兩岸青年暑期參訪交流活動圓滿收官</h5>
+                <p class="news-date"><i class="bi bi-calendar3"></i> <span data-i18n="news6.date">2024年8月19日</span></p>
+                <p class="news-desc" data-i18n="news6.desc">由清華大學兩岸發展研究院、雁行台灣協會共同組織，24位台灣高校學生完成為期十天的北京參訪交流之旅。</p>
               </div>
             </div>
 
@@ -1285,17 +1307,17 @@
         <div class="modal-dialog modal-lg modal-dialog-centered">
           <div class="modal-content news-modal-content">
             <div class="modal-header news-modal-header">
-              <span class="news-source">Yahoo 新聞</span>
+              <span class="news-source" data-i18n="news1.source">Yahoo 新聞</span>
               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body news-modal-body">
               <img src="https://media.zenfs.com/ko/ner.gov.tw/5e4dbe533ee181adf5dcedf2b5205d43" alt="單國璽基金會小小職人計畫" class="news-modal-img">
-              <h5 class="news-modal-title">單國璽基金會「小小職人計畫」 原鄉學童一探AI科技奧秘</h5>
-              <p class="news-date"><i class="bi bi-calendar3"></i> 2025年1月24日</p>
-              <p>單國璽基金會「小小職人計畫」將AI科技教育帶入泰武鄉原鄉，讓學童透過互動式學習平台與AI工具，親身體驗人工智慧在日常生活中的各種應用。此計畫旨在縮短城鄉數位落差，讓偏鄉孩子也能接觸最新科技，啟發對未來的想像力與創造力。</p>
+              <h5 class="news-modal-title" data-i18n="news1.title">單國璽基金會「小小職人計畫」 原鄉學童一探AI科技奧秘</h5>
+              <p class="news-date"><i class="bi bi-calendar3"></i> <span data-i18n="news1.date">2025年1月24日</span></p>
+              <p data-i18n="news1.body">單國璽基金會「小小職人計畫」將AI科技教育帶入泰武鄉原鄉，讓學童透過互動式學習平台與AI工具，親身體驗人工智慧在日常生活中的各種應用。此計畫旨在縮短城鄉數位落差，讓偏鄉孩子也能接觸最新科技，啟發對未來的想像力與創造力。</p>
             </div>
             <div class="modal-footer news-modal-footer">
-              <a href="https://tw.news.yahoo.com/%E5%96%AE%E5%9C%8B%E7%92%BD%E5%9F%BA%E9%87%91%E6%9C%83-%E5%B0%8F%E5%B0%8F%E8%81%B7%E4%BA%BA%E8%A8%88%E7%95%AB-%E5%8E%9F%E9%84%89%E5%AD%B8%E7%AB%A5-%E6%8E%A2ai%E7%A7%91%E6%8A%80%E5%A5%A7%E7%A7%98-022728501.html" target="_blank" rel="noopener noreferrer" class="btn news-modal-btn">閱讀全文 <i class="bi bi-box-arrow-up-right"></i></a>
+              <a href="https://tw.news.yahoo.com/%E5%96%AE%E5%9C%8B%E7%92%BD%E5%9F%BA%E9%87%91%E6%9C%83-%E5%B0%8F%E5%B0%8F%E8%81%B7%E4%BA%BA%E8%A8%88%E7%95%AB-%E5%8E%9F%E9%84%89%E5%AD%B8%E7%AB%A5-%E6%8E%A2ai%E7%A7%91%E6%8A%80%E5%A5%A7%E7%A7%98-022728501.html" target="_blank" rel="noopener noreferrer" class="btn news-modal-btn"><span data-i18n="news.readmore">閱讀全文</span> <i class="bi bi-box-arrow-up-right"></i></a>
             </div>
           </div>
         </div>
@@ -1305,17 +1327,17 @@
         <div class="modal-dialog modal-lg modal-dialog-centered">
           <div class="modal-content news-modal-content">
             <div class="modal-header news-modal-header">
-              <span class="news-source">臺師大新聞</span>
+              <span class="news-source" data-i18n="news2.source">臺師大新聞</span>
               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body news-modal-body">
               <img src="assets/img/專題介紹/HR人資AI系統/HR人資AI系統.webp" alt="臺師大AI智慧孿生管家技術" class="news-modal-img">
-              <h5 class="news-modal-title">臺師大AI智慧孿生管家技術亮相 激發學生創新能力</h5>
-              <p class="news-date"><i class="bi bi-calendar3"></i> 2024年6月11日</p>
-              <p>臺師大科技應用與人力資源發展學系蔡芸琤教授主持的PecuLab實驗室團隊，於2024年6月4日至7日在南港展覽館舉辦的COMPUTEX/InnoVEX 2024展出「AI智慧孿生管家技術」，成功吸引展場焦點目光。學生展示了橫跨AIoT、eHR與eLearning三大領域的數位孿生專題，直接向參觀者呈現最小可行產品，充分展現臺師大學生的創新能量。</p>
+              <h5 class="news-modal-title" data-i18n="news2.title">臺師大AI智慧孿生管家技術亮相 激發學生創新能力</h5>
+              <p class="news-date"><i class="bi bi-calendar3"></i> <span data-i18n="news2.date">2024年6月11日</span></p>
+              <p data-i18n="news2.body">臺師大科技應用與人力資源發展學系蔡芸琤教授主持的PecuLab實驗室團隊，於2024年6月4日至7日在南港展覽館舉辦的COMPUTEX/InnoVEX 2024展出「AI智慧孿生管家技術」，成功吸引展場焦點目光。學生展示了橫跨AIoT、eHR與eLearning三大領域的數位孿生專題，直接向參觀者呈現最小可行產品，充分展現臺師大學生的創新能量。</p>
             </div>
             <div class="modal-footer news-modal-footer">
-              <a href="https://pr.ntnu.edu.tw/ntnunews/index.php?mode=data&id=22618" target="_blank" rel="noopener noreferrer" class="btn news-modal-btn">閱讀全文 <i class="bi bi-box-arrow-up-right"></i></a>
+              <a href="https://pr.ntnu.edu.tw/ntnunews/index.php?mode=data&id=22618" target="_blank" rel="noopener noreferrer" class="btn news-modal-btn"><span data-i18n="news.readmore">閱讀全文</span> <i class="bi bi-box-arrow-up-right"></i></a>
             </div>
           </div>
         </div>
@@ -1325,17 +1347,17 @@
         <div class="modal-dialog modal-lg modal-dialog-centered">
           <div class="modal-content news-modal-content">
             <div class="modal-header news-modal-header">
-              <span class="news-source">臺師大校友</span>
+              <span class="news-source" data-i18n="news3.source">臺師大校友</span>
               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body news-modal-body">
               <img src="https://alumni.ntnu.edu.tw/UploadImage/ActiveMessageItem/637951407277005762.jpg" alt="田家炳獎學金頒獎" class="news-modal-img">
-              <h5 class="news-modal-title">田家炳優秀博士生及人文德順獎學金頒獎 鼓勵學生耕耘學業回饋社會</h5>
-              <p class="news-date"><i class="bi bi-calendar3"></i> 2022年8月1日</p>
-              <p>國立臺灣師範大學教育學院於2022年8月1日舉辦聯合頒獎典禮，共表彰14位優秀學生。田家炳基金會成立於1982年香港，旨在培育高水準教育研究人才；人文德順獎學金則鼓勵人文領域學生積極耕耘學業，同時回饋社會。本次典禮肯定博士生的研究潛力，激勵學生在學術與公益道路上持續前行。</p>
+              <h5 class="news-modal-title" data-i18n="news3.title">田家炳優秀博士生及人文德順獎學金頒獎 鼓勵學生耕耘學業回饋社會</h5>
+              <p class="news-date"><i class="bi bi-calendar3"></i> <span data-i18n="news3.date">2022年8月1日</span></p>
+              <p data-i18n="news3.body">國立臺灣師範大學教育學院於2022年8月1日舉辦聯合頒獎典禮，共表彰14位優秀學生。田家炳基金會成立於1982年香港，旨在培育高水準教育研究人才；人文德順獎學金則鼓勵人文領域學生積極耕耘學業，同時回饋社會。本次典禮肯定博士生的研究潛力，激勵學生在學術與公益道路上持續前行。</p>
             </div>
             <div class="modal-footer news-modal-footer">
-              <a href="https://alumni.ntnu.edu.tw/ActiveMessage/MessageView?itemid=2246&mid=48&page=0&GroupName=%E7%84%A1%E5%88%86%E9%A1%9E" target="_blank" rel="noopener noreferrer" class="btn news-modal-btn">閱讀全文 <i class="bi bi-box-arrow-up-right"></i></a>
+              <a href="https://alumni.ntnu.edu.tw/ActiveMessage/MessageView?itemid=2246&mid=48&page=0&GroupName=%E7%84%A1%E5%88%86%E9%A1%9E" target="_blank" rel="noopener noreferrer" class="btn news-modal-btn"><span data-i18n="news.readmore">閱讀全文</span> <i class="bi bi-box-arrow-up-right"></i></a>
             </div>
           </div>
         </div>
@@ -1345,17 +1367,17 @@
         <div class="modal-dialog modal-lg modal-dialog-centered">
           <div class="modal-content news-modal-content">
             <div class="modal-header news-modal-header">
-              <span class="news-source">臺師大新聞</span>
+              <span class="news-source" data-i18n="news4.source">臺師大新聞</span>
               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body news-modal-body">
               <img src="assets/img/參賽與活動照片/實習故事競賽.webp" alt="實習故事競賽" class="news-modal-img">
-              <h5 class="news-modal-title">職涯發展中心實習故事競賽 展現學生收穫與成長</h5>
-              <p class="news-date"><i class="bi bi-calendar3"></i> 2024年11月29日</p>
-              <p>臺師大職涯發展中心於2024年11月26日舉辦實習故事競賽頒獎典禮，表揚在各產業實習並有卓越表現的學生。得獎學生分享了在科技、金融、公關等領域克服挑戰的歷程，從培養專業技能、突破語言障礙，到掌握職場溝通策略，充分展現實習期間的豐碩收穫與個人成長。</p>
+              <h5 class="news-modal-title" data-i18n="news4.title">職涯發展中心實習故事競賽 展現學生收穫與成長</h5>
+              <p class="news-date"><i class="bi bi-calendar3"></i> <span data-i18n="news4.date">2024年11月29日</span></p>
+              <p data-i18n="news4.body">臺師大職涯發展中心於2024年11月26日舉辦實習故事競賽頒獎典禮，表揚在各產業實習並有卓越表現的學生。得獎學生分享了在科技、金融、公關等領域克服挑戰的歷程，從培養專業技能、突破語言障礙，到掌握職場溝通策略，充分展現實習期間的豐碩收穫與個人成長。</p>
             </div>
             <div class="modal-footer news-modal-footer">
-              <a href="https://pr.ntnu.edu.tw/ntnunews/index.php?mode=data&id=23058" target="_blank" rel="noopener noreferrer" class="btn news-modal-btn">閱讀全文 <i class="bi bi-box-arrow-up-right"></i></a>
+              <a href="https://pr.ntnu.edu.tw/ntnunews/index.php?mode=data&id=23058" target="_blank" rel="noopener noreferrer" class="btn news-modal-btn"><span data-i18n="news.readmore">閱讀全文</span> <i class="bi bi-box-arrow-up-right"></i></a>
             </div>
           </div>
         </div>
@@ -1365,17 +1387,17 @@
         <div class="modal-dialog modal-lg modal-dialog-centered">
           <div class="modal-content news-modal-content">
             <div class="modal-header news-modal-header">
-              <span class="news-source">獎金獵人</span>
+              <span class="news-source" data-i18n="news5.source">獎金獵人</span>
               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body news-modal-body">
               <img src="assets/img/參賽與活動照片/郵政大數據競賽.webp" alt="郵政大數據競賽優等獎" class="news-modal-img">
-              <h5 class="news-modal-title">AI郵局 智創新局 — 2024 郵政大數據競賽</h5>
-              <p class="news-date"><i class="bi bi-calendar3"></i> 2024年</p>
-              <p>以「AI郵局 智創新局」為題參加2024郵政大數據競賽，運用人工智慧技術結合郵政業務數據，提出創新解決方案，榮獲<strong>優等獎</strong>。本次競賽展現了AI技術在傳統郵政產業的應用潛力，透過大數據分析優化服務流程，為郵政數位轉型提出具體可行的建議方向。</p>
+              <h5 class="news-modal-title" data-i18n="news5.title">AI郵局 智創新局 — 2024 郵政大數據競賽</h5>
+              <p class="news-date"><i class="bi bi-calendar3"></i> <span data-i18n="news5.date">2024年</span></p>
+              <p data-i18n="news5.body">以「AI郵局 智創新局」為題參加2024郵政大數據競賽，運用人工智慧技術結合郵政業務數據，提出創新解決方案，榮獲<strong>優等獎</strong>。本次競賽展現了AI技術在傳統郵政產業的應用潛力，透過大數據分析優化服務流程，為郵政數位轉型提出具體可行的建議方向。</p>
             </div>
             <div class="modal-footer news-modal-footer">
-              <a href="https://contest.bhuntr.com/tw/snnzd64zxjep1l0sxm/article/3795/" target="_blank" rel="noopener noreferrer" class="btn news-modal-btn">閱讀全文 <i class="bi bi-box-arrow-up-right"></i></a>
+              <a href="https://contest.bhuntr.com/tw/snnzd64zxjep1l0sxm/article/3795/" target="_blank" rel="noopener noreferrer" class="btn news-modal-btn"><span data-i18n="news.readmore">閱讀全文</span> <i class="bi bi-box-arrow-up-right"></i></a>
             </div>
           </div>
         </div>
@@ -1385,17 +1407,17 @@
         <div class="modal-dialog modal-lg modal-dialog-centered">
           <div class="modal-content news-modal-content">
             <div class="modal-header news-modal-header">
-              <span class="news-source">清華大學</span>
+              <span class="news-source" data-i18n="news6.source">清華大學</span>
               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body news-modal-body">
               <img src="assets/img/參賽與活動照片/清華兩岸青年交流會/清大西門.webp" alt="兩岸青年暑期參訪交流活動" class="news-modal-img">
-              <h5 class="news-modal-title">2024年兩岸青年暑期參訪交流活動圓滿收官</h5>
-              <p class="news-date"><i class="bi bi-calendar3"></i> 2024年8月19日</p>
-              <p>由清華大學兩岸發展研究院、雁行台灣協會共同組織的「2024年兩岸青年暑期參訪交流活動」圓滿收官，來自台灣高校的24位同學完成了為期十天的北京之行。活動期間走訪清華大學、北京大學等知名學府，並與兩岸青年進行深度交流，增進彼此對學術與文化的瞭解，拓展國際視野。</p>
+              <h5 class="news-modal-title" data-i18n="news6.title">2024年兩岸青年暑期參訪交流活動圓滿收官</h5>
+              <p class="news-date"><i class="bi bi-calendar3"></i> <span data-i18n="news6.date">2024年8月19日</span></p>
+              <p data-i18n="news6.body">由清華大學兩岸發展研究院、雁行台灣協會共同組織的「2024年兩岸青年暑期參訪交流活動」圓滿收官，來自台灣高校的24位同學完成了為期十天的北京之行。活動期間走訪清華大學、北京大學等知名學府，並與兩岸青年進行深度交流，增進彼此對學術與文化的瞭解，拓展國際視野。</p>
             </div>
             <div class="modal-footer news-modal-footer">
-              <a href="https://www.icsd.tsinghua.edu.cn/info/ktyj/2182" target="_blank" rel="noopener noreferrer" class="btn news-modal-btn">閱讀全文 <i class="bi bi-box-arrow-up-right"></i></a>
+              <a href="https://www.icsd.tsinghua.edu.cn/info/ktyj/2182" target="_blank" rel="noopener noreferrer" class="btn news-modal-btn"><span data-i18n="news.readmore">閱讀全文</span> <i class="bi bi-box-arrow-up-right"></i></a>
             </div>
           </div>
         </div>
@@ -1418,7 +1440,7 @@
               <div class="address" text-align="center">
                 <i class="bi bi-geo-alt" text-align="center" ></i>
                 <h4>Location:</h4>
-                <p>臺北市大安區師大路9號</p>
+                <p data-i18n="contact.addr">臺北市大安區師大路9號</p>
               </div>
 
               <div class="email" text-align="center">
@@ -1480,7 +1502,7 @@
   <!-- ======= Footer ======= -->
   <footer id="footer">
     <div class="container">
-      <h3>孫源智</h3>
+      <h3 data-i18n="footer.name">孫源智</h3>
       <div class="social-links">
         <a href="https://www.facebook.com/yuanchi.soon"  ><i class="bx bxl-facebook"></i></a>
         <a href="https://www.instagram.com/byronsoon.0416" ><i class="bx bxl-instagram"></i></a>
@@ -1516,6 +1538,30 @@
 
   <!-- Template Main JS File -->
   <script defer src="assets/js/main.js"></script>
+
+  <script>
+  let currentLang = 'zh';
+  const cache = {};
+
+  async function loadLang(lang) {
+    if (!cache[lang]) {
+      const res = await fetch(`assets/locales/${lang}.json`);
+      cache[lang] = await res.json();
+    }
+    const dict = cache[lang];
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (dict[key] !== undefined) el.innerHTML = dict[key];
+    });
+    document.getElementById('lang-toggle').textContent = lang === 'zh' ? 'EN' : '中文';
+    currentLang = lang;
+  }
+
+  function toggleLang() {
+    loadLang(currentLang === 'zh' ? 'en' : 'zh');
+  }
+
+  </script>
 
 </body>
 
