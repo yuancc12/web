@@ -1577,6 +1577,16 @@
     document.querySelectorAll('#lang-switcher button').forEach(btn => {
       btn.classList.toggle('lang-active', btn.dataset.lang === lang);
     });
+    if (dict['hero.typed'] && window.typedInstance) {
+      window.typedInstance.destroy();
+      window.typedInstance = new Typed('.typed', {
+        strings: dict['hero.typed'].split(','),
+        loop: true,
+        typeSpeed: 100,
+        backSpeed: 50,
+        backDelay: 2000
+      });
+    }
     currentLang = lang;
   }
 
